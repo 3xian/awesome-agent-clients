@@ -69,6 +69,7 @@ Native or Electron apps that run on the desktop, most with mobile/web companions
 - [proliferate](https://github.com/proliferate-ai/proliferate) [![★](https://img.shields.io/github/stars/proliferate-ai/proliferate?style=flat-square&label=%E2%98%85&color=2ea043)](https://github.com/proliferate-ai/proliferate/stargazers) 🔓 — Local + cloud agent IDE (YC S25) running Claude Code, Codex, OpenCode, and Cursor in parallel via each agent's native harness. `AGPL-3.0` `Desktop/Web/Cloud` `4 agents`
 - [Conductor](https://www.conductor.build/) 🔒 — macOS app (Melty Labs) running agents in parallel, each in an isolated workspace with branch, terminal, and diff. `closed-source` `mac` `MCP` `Claude Code/Codex/+2`
 - [AgentsRoom](https://agentsroom.dev/) 🔒 — Desktop app (with iOS/Android companions) orchestrating CLI agents across projects as native local processes. `closed-source` `mac/Win/Linux/iOS/Android` `MCP` `7 agents`
+- [Kanban Pro](https://goodguyapps.com/) 🔒 — Kanban app that keeps tickets as local Markdown files, opens an agent terminal on each one, and can run a different agent at each column. `closed-source` `mac/Win/Linux` `MCP` `8 agents`
 
 ## Terminal & CLI orchestrators
 
